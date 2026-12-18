@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sabbir-ahmed-ruet.github.io/sitemap.xml
