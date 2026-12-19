@@ -244,7 +244,7 @@ const water=new Mesh(geo,new ShaderMaterial({uniforms:U,transparent:true,polygon
     if(ptr.down){const dx=e.clientX-ptr.down;ptr.down=e.clientX;drag-=dx*.22;dragV=-dx*9;ptr.moved+=Math.abs(dx)}kick()},{passive:true});
   root.addEventListener('pointerleave',()=>{ptr.on=false;kick()});
   canvas.addEventListener('pointerdown',e=>{ptr.down=e.clientX||1;ptr.moved=0;dragV=0;root.classList.add('grab')});
-  addEventListener('pointerup',e=>{if(ptr.down&&ptr.moved<6&&!calm.matches){const g=ground(e.clientX,e.clientY);if(g){U.uPing.value.set(g.x,g.z);U.uPingT.value=0}}ptr.down=0;root.classList.remove('grab')});
+  addEventListener('pointerup',e=>{if(ptr.down&&ptr.moved<6){const g=ground(e.clientX,e.clientY);if(g){if(!calm.matches){U.uPing.value.set(g.x,g.z);U.uPingT.value=0}if(active==='contact'){const la=LAT0-g.z/10,lo=g.x/K+90;P.pick=[lo,la];V.contact.pins.pick=['Here'];showPins(active);kick();dispatchEvent(new CustomEvent('place',{detail:la.toFixed(2)+'° N, '+lo.toFixed(2)+'° E'}))}}}ptr.down=0;root.classList.remove('grab')});
   addEventListener('pointercancel',()=>{ptr.down=0;root.classList.remove('grab')});
   new MutationObserver(themed).observe(root,{attributes:true,attributeFilter:['data-theme']});
   size();themed();root.classList.add('live');
