@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sabbir Ahmed | GIS, Remote Sensing and Urban Planning</title>
-<meta name="description" content="Sabbir Ahmed studies urban and regional planning at RUET, Bangladesh, and uses GIS and satellite data to research urban heat, flood vulnerability and green infrastructure.">
+<meta name="description" content="Sabbir Ahmed studies urban and regional planning at RUET, Bangladesh, and uses GIS, satellite imagery and field surveys to research urban heat, flood vulnerability and green infrastructure, with a growing interest in GeoAI and geospatial data science.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M22 2h40v60H2V22A20 20 0 0 1 22 2z' fill='%237b1e4b'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='31' fill='%23fff' text-anchor='middle'%3ESA%3C/text%3E%3C/svg%3E">
 <meta property="og:title" content="Sabbir Ahmed | GIS, Remote Sensing and Urban Planning">
 <meta property="og:description" content="Research on urban heat, flood vulnerability and green infrastructure in Bangladesh.">
@@ -14,9 +14,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://sabbir-ahmed-ruet.github.io/">
 <link rel="preload" href="assets/fonts/brygada.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/portrait.jpg" as="image">
+<link rel="preload" href="assets/portrait.webp" as="image">
 <script>{let t=new URLSearchParams(location.search).get('theme');/* new visits open light; a refresh keeps the theme in use */try{const n=performance.getEntriesByType('navigation')[0]?.type;if(n==='reload'||n==='back_forward')t=sessionStorage.getItem('sa-theme')||t;else sessionStorage.removeItem('sa-theme')}catch{}if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('opening');document.documentElement.dataset.theme=t==='dark'?'dark':'light'}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sabbir Ahmed","url":"https://sabbir-ahmed-ruet.github.io/","sameAs":["https://www.researchgate.net/profile/Sabbir-Ahmed-141","https://github.com/sabbir-ahmed-ruet"],"jobTitle":"Urban and Regional Planning student","affiliation":{"@type":"CollegeOrUniversity","name":"Rajshahi University of Engineering & Technology"},"knowsAbout":["GIS","Remote sensing","Google Earth Engine","Urban planning","Climate hazards"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Sabbir Ahmed","url":"https://sabbir-ahmed-ruet.github.io/","sameAs":["https://scholar.google.com/citations?user=zI7CnHkAAAAJ","https://www.researchgate.net/profile/Sabbir-Ahmed-141","https://github.com/sabbir-ahmed-ruet"],"jobTitle":"Urban and Regional Planning student","affiliation":{"@type":"CollegeOrUniversity","name":"Rajshahi University of Engineering & Technology"},"knowsAbout":["GIS","Remote sensing","Google Earth Engine","Urban planning","Climate hazards"]}</script>
 <style>
 @font-face{font-family:Anek;src:url(assets/fonts/anek.woff2) format("woff2");font-display:swap;font-weight:300 700}
 @font-face{font-family:Brygada;src:url(assets/fonts/brygada.woff2) format("woff2");font-display:swap;font-weight:400 700}
@@ -63,11 +63,11 @@ h1{font-size:clamp(52px,8.6vw,124px);font-weight:500;line-height:.92;letter-spac
 .lead{font-size:clamp(19px,1.7vw,23px);line-height:1.42;margin:26px 0 30px;max-width:34ch}
 .row{display:flex;flex-wrap:wrap;gap:12px}
 .portrait{position:relative;margin:0 18px 18px 0;--c:150px 4px 4px 4px;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .25s ease-out}
-.portrait::before{content:"";position:absolute;inset:0;transform:translate(18px,18px);border-radius:var(--c);background:linear-gradient(160deg,var(--brand),var(--river))}
-.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:880/1045;object-fit:cover;object-position:50% 100%;border-radius:var(--c);background:#fff}
-[data-theme=dark] .portrait{--c:4px 150px 4px 4px;margin:0 0 18px 18px}[data-theme=dark] .portrait::before{transform:translate(-18px,18px)}
+.portrait::before{content:"";position:absolute;inset:0;transform:translate(18px,18px);border-radius:var(--c);background:linear-gradient(160deg,var(--brand),var(--river));opacity:.5;clip-path:polygon(100% 0,100% 100%,0 100%,0 calc(100% - 18px),calc(100% - 18px) calc(100% - 18px),calc(100% - 18px) 0)}
+.portrait img{position:relative;display:block;width:100%;height:auto;aspect-ratio:880/1045;object-fit:cover;object-position:50% 100%;border-radius:var(--c)}
+[data-theme=dark] .portrait{--c:4px 150px 4px 4px;margin:0 0 18px 18px}[data-theme=dark] .portrait::before{transform:translate(-18px,18px);clip-path:polygon(0 0,0 100%,100% 100%,100% calc(100% - 18px),18px calc(100% - 18px),18px 0)}
 [data-theme=dark] .hero::before{background:linear-gradient(270deg,var(--bg) 14%,color-mix(in srgb,var(--bg) 90%,transparent) 38%,transparent 56%)}
-.txt{justify-self:start}[data-theme=dark] .wname:not(.sea){color:var(--ink);text-shadow:0 0 4px var(--bg),0 0 4px var(--bg),0 0 8px var(--bg),0 0 8px var(--bg)}.role{font:italic 500 clamp(20px,1.8vw,26px)/1.25 Brygada,Georgia,serif;color:var(--brand);margin-top:22px}.role+.lead{margin-top:12px}
+.txt{justify-self:start}[data-theme=dark] .wname:not(.sea){color:var(--ink);text-shadow:0 0 4px var(--bg),0 0 4px var(--bg),0 0 8px var(--bg),0 0 8px var(--bg)}.role{font:italic 500 clamp(20px,1.8vw,26px)/1.25 Brygada,Georgia,serif;color:var(--brand);margin-top:22px}.role+.row{margin-top:30px}
 .stats{padding:30px 0}.stats ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 40px}.stats li{line-height:1.35;max-width:24ch}.stats b{display:block;font:500 clamp(40px,4.4vw,60px)/1 Brygada,Georgia,serif;color:var(--brand);margin-bottom:6px}
 h4{font:600 17px/1.3 Anek,"Segoe UI",sans-serif;color:var(--brand);margin:0 0 16px}.job+h4{margin-top:30px;padding-top:26px;border-top:1px solid var(--line)}
 h3 a{text-decoration-thickness:1px;text-decoration-color:var(--brand)}h3 a:hover{color:var(--brand);text-decoration-thickness:2px}
@@ -80,7 +80,7 @@ h3 a{text-decoration-thickness:1px;text-decoration-color:var(--brand)}h3 a:hover
 .els{font:700 18px/1 Tiempos,"Times New Roman",Tinos,Times,serif;letter-spacing:.035em;color:#ff4203}.wfm{font:700 17px/1 Arial,Helvetica,sans-serif;color:#162b75}.sd{font:700 17px/1 Arial,Helvetica,sans-serif;color:#089030}
 .plate img{display:block;height:34px;width:auto}.ve dd{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}.ve dt{padding-top:2px}.study .plate{margin-left:auto}
 .study h3{font-size:clamp(20px,1.65vw,24px);line-height:1.24;text-wrap:pretty}
-.tag.rev{display:inline-flex;align-items:center;gap:7px;background:var(--ink);color:var(--bg);font-weight:600;padding:6px 13px 5px}.tag.rev .i{width:16px;height:16px;margin-top:-2px}.act .tag.rev{justify-content:center}
+.tag.rev{display:inline-flex;align-items:center;gap:7px;background:var(--ink);color:var(--bg);font-weight:600;padding:6px 13px 5px}.tag.acc{display:inline-flex;align-items:center;gap:7px;background:var(--river);color:var(--bg);font-weight:600;padding:6px 13px 5px}.tag.rev .i,.tag.acc .i{width:16px;height:16px;margin-top:-2px}.act .tag.rev,.act .tag.acc{justify-content:center}
 .sub-to{margin-left:auto;display:inline-flex;align-items:center;gap:8px;font-size:15px}.sub-to .plate{margin:0;min-height:24px;padding:3px 7px 2px}.sub-to .els{font-size:14px}.sub-to .wfm{font-size:13.5px}
 .res{border-top:1px solid var(--line);padding-top:14px}.res b{display:block;font-weight:600;color:var(--brand)}
 .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}.figs.n2{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -127,7 +127,7 @@ h3 a{text-decoration-thickness:1px;text-decoration-color:var(--brand)}h3 a:hover
 .half{min-height:100vh;display:grid;align-items:center;padding:110px 0}
 .half .panel{width:min(540px,100%)}.half h2{font-size:clamp(30px,3vw,42px)}.right .panel{margin-left:auto}
 .facts{margin:24px 0 0;display:grid;gap:14px}.facts div{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;padding-top:13px;border-top:1px solid var(--line)}
-dt{color:var(--soft)}dd{margin:0}dl{margin:0}
+.facts.plan{margin-top:18px;gap:0;font-size:16px;line-height:1.4}.facts.plan div{grid-template-columns:92px minmax(0,1fr);padding:9px 0 8px}dt{color:var(--soft)}dd{margin:0}dl{margin:0}
 /* research */
 .intro{background:var(--band);color:var(--band-ink);padding:clamp(56px,8vw,104px) 0;pointer-events:auto}
 .intro .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px 80px;align-items:center}
@@ -156,12 +156,14 @@ dt{color:var(--soft)}dd{margin:0}dl{margin:0}
 .job+.job{margin-top:28px;padding-top:26px;border-top:1px solid var(--line)}.job .when{color:var(--soft);margin:5px 0 12px}.job li{padding-left:20px;position:relative;margin-top:8px}
 .job li::before{content:"";position:absolute;left:0;top:.6em;width:9px;height:2px;background:var(--brand)}
 #work .panel{width:min(620px,100%)}#work h2{margin-bottom:28px}
-/* skills */
-#skills{padding:clamp(64px,9vw,120px) 0}
-#skills .grid{margin-top:clamp(32px,4vw,56px);display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:34px 40px}
-#skills .grid>div{grid-column:span 4;border-top:2px solid var(--brand);padding-top:18px}#skills .grid>.w{grid-column:span 8}
-#skills h3{margin-bottom:14px}.names{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:20px;line-height:1.5}.names.l{font:500 clamp(25px,2.7vw,36px)/1.3 Brygada,Georgia,serif;gap:4px 30px}
-.sub{color:var(--soft);margin-top:12px}
+/* interests and skills */
+#interests{padding:clamp(60px,8vw,104px) 0}#interests .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:28px 60px}
+.two-up{display:grid;grid-template-columns:1fr 1.25fr;gap:0 48px}.two-up li{font:italic 500 clamp(19px,1.6vw,23px)/1.3 Brygada,Georgia,serif;padding:15px 0 13px;border-top:1px solid var(--line);color:var(--brand)}
+#skills{padding:clamp(56px,7vw,92px) 0 clamp(30px,4vw,52px);border-top:0}
+#peaks{position:relative;margin-top:18px;touch-action:pan-y}#peaks canvas{display:none}#peaks ul{display:flex;flex-wrap:wrap;gap:10px 30px;padding-inline:max(4vw,18px)}#peaks li{font:500 19px/1 Brygada,Georgia,serif;letter-spacing:-.01em;white-space:nowrap}
+#peaks li.l,.shade .l{font-size:clamp(25px,2.9vw,42px)}#peaks li.m,.shade .m{font-size:clamp(20px,1.95vw,28px)}#peaks li.s,.shade .s{font-size:clamp(17.5px,1.45vw,21px);font-weight:600}
+#peaks.on{overflow:hidden;user-select:none;pointer-events:auto}#peaks.on canvas{display:block;position:absolute;inset:0;width:100%;height:100%}#peaks.on ul{display:block;padding:0}#peaks.on li{position:absolute;left:0;top:0;cursor:grab;will-change:transform;transition:color .2s}#peaks.on li:hover{color:var(--brand)}#peaks.on li{text-shadow:0 0 2px var(--halo),0 0 3px var(--halo),0 0 6px var(--halo),0 0 11px var(--halo),0 0 18px var(--halo)}#peaks{--halo:#fbf5f7}[data-theme=dark] #peaks{--halo:#2a0f20}
+.shade{position:absolute;inset:0;pointer-events:none;filter:blur(2.5px)}.shade span{position:absolute;left:0;top:0;white-space:nowrap;font:500 19px/1 Brygada,Georgia,serif;letter-spacing:-.01em;color:#3a0f28;will-change:transform}[data-theme=dark] .shade span{color:#0d0309}
 /* contact */
 #contact .panel{width:min(600px,100%)}.mail{display:inline-block;font:500 clamp(21px,2.5vw,31px)/1.2 Brygada,Georgia,serif;margin:20px 0 24px;overflow-wrap:anywhere;color:var(--brand)}
 footer{position:relative;z-index:2;background:var(--band);color:var(--band-ink);padding:52px 0 26px}
@@ -177,7 +179,7 @@ footer .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1.4fr) 
  .hero .portrait{width:min(230px,62vw);margin-top:16px}
  .half{min-height:0;padding:46svh 0 48px}.half .panel,#work .panel,#contact .panel{width:100%}.right .panel{margin:0}
  .intro .wrap{grid-template-columns:minmax(0,1fr)}
- #skills .grid{grid-template-columns:minmax(0,1fr)}#skills .grid>div,#skills .grid>.w{grid-column:1/-1}.mail{font-size:clamp(15px,4.7vw,24px)}.big{font-size:31px}
+ #interests .wrap,.two-up{grid-template-columns:minmax(0,1fr)}.mail{font-size:clamp(15px,4.7vw,24px)}.big{font-size:31px}
  .pin b{font-size:15px}#readout{display:none}
 }
 @media(min-width:860px){[data-theme=dark] .hero .wrap{grid-template-columns:minmax(0,340px) minmax(0,480px);justify-content:space-between}[data-theme=dark] h1{font-size:clamp(52px,7.6vw,112px)}[data-theme=dark] .portrait{order:-1}}
@@ -251,55 +253,58 @@ if(!root.classList.contains('opening'))box.remove();else{
     <div class="txt">
       <h1>Sabbir Ahmed</h1>
       <p class="role">GIS, remote sensing and urban planning</p>
-      <p class="lead">I study urban and regional planning at RUET, and use satellite data to research heat, floods and green infrastructure in Bangladesh.</p>
       <div class="row"><a class="btn main" href="#projects">See the projects</a><a class="btn cv" href="#contact"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download CV</a></div>
     </div>
-    <figure class="portrait" id="portrait"><img src="assets/portrait.jpg" width="880" height="1045" alt="Sabbir Ahmed in a charcoal suit and red tie, against a light gray background"></figure>
+    <figure class="portrait" id="portrait"><img src="assets/portrait.webp" width="880" height="1045" alt="Sabbir Ahmed in a charcoal suit and red tie, against a light gray background"></figure>
   </div>
 </section>
 
 <section class="stats solid" aria-label="At a glance"><div class="wrap"><ul>
-  <li><b>2</b>conference papers published in 2026</li><li><b>3</b>manuscripts under review</li><li><b>4</b>districts supported with drone image processing</li><li><b>4</b>field survey locations for a GIZ baseline study</li>
+  <li><b>3</b>conference papers, one of them accepted for January 2027</li><li><b>2</b>manuscripts under review</li><li><b>4</b>districts supported with drone image processing</li><li><b>4</b>field survey locations for a GIZ baseline study</li>
 </ul></div></section>
 
 <section class="half right" id="about" data-view="profile" data-side="right">
   <div class="wrap"><div class="panel">
     <h2>About me</h2>
-    <p style="margin-top:18px">I am a Bachelor of Urban &amp; Regional Planning student at Rajshahi University of Engineering &amp; Technology (RUET). My research looks at how Bangladeshi cities and rural communities cope with heat, flooding and the loss of green cover.</p>
-    <p style="margin-top:12px">I work with two kinds of data. Satellite and drone imagery show how a place is changing. Household surveys and interviews show who that change affects.</p>
+    <p style="margin-top:20px">I am an undergraduate student of Urban and Regional Planning at Rajshahi University of Engineering &amp; Technology (RUET), Bangladesh. My research looks at how cities and rural communities cope with heat, flooding and the loss of green cover.</p>
+    <p style="margin-top:14px">My practical experience covers satellite image analysis, GIS mapping, drone image processing and household survey fieldwork, gained through five co-authored studies, a GIS internship and a baseline study for GIZ.</p>
+    <p style="margin-top:14px">I have a strong interest in GeoAI and geospatial data science, and I am exploring how machine learning and spatial statistics can extend this work. My long-term aim is research that turns spatial data into evidence for planning and climate resilience.</p>
     <h3 style="margin-top:30px">Academic background</h3>
     <dl class="facts" style="margin-top:14px">
       <div><dt>Degree</dt><dd>Bachelor of Urban &amp; Regional Planning, RUET, Sep 2023 to present</dd></div>
-      <div><dt>CGPA</dt><dd>3.50 out of 4.00, through 4th semester</dd></div>
+      <div><dt>CGPA</dt><dd>3.50 out of 4.00, through 5th semester</dd></div>
       <div><dt>Coursework</dt><dd>GIS and remote sensing, environmental planning and management, natural hazards and disaster management, statistics, economics</dd></div>
-      <div><dt>Interests</dt><dd>GeoAI and machine learning, Earth observation, climate hazards, environmental monitoring, urban analytics</dd></div>
+      <div><dt>Languages</dt><dd>Bangla (native), English (full professional), Hindi (speaking)</dd></div>
     </dl>
   </div></div>
 </section>
 
-<section class="solid" id="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <div class="grid">
-    <div class="w"><h3>Geospatial</h3><ul class="names l"><li>ArcGIS Pro</li><li>QGIS</li><li>Google Earth Engine</li><li>Google Earth Pro</li></ul></div>
-    <div><h3>Languages</h3><ul class="names"><li>Bangla, native</li><li>English, full professional</li><li>Hindi, speaking</li></ul></div>
-    <div><h3>Programming</h3><ul class="names"><li>Python</li><li>JavaScript</li></ul><p class="sub">Pandas, NumPy, Geemap, GeoPandas, Rasterio, Scikit-learn, Matplotlib</p></div>
-    <div><h3>Research methods</h3><p>Land surface temperature and heat island analysis, multi-criteria decision analysis, principal component analysis, surveys, interviews and focus groups</p></div>
-    <div><h3>Analysis and design</h3><ul class="names"><li>SPSS</li><li>Atlas.ti</li><li>AutoCAD</li><li>SketchUp</li><li>D5 Render</li><li>Microsoft Office</li></ul></div>
+<section class="solid" id="interests"><div class="wrap">
+  <h2>Research interests</h2>
+  <div class="two-up">
+    <ul><li>GeoAI</li><li>Geospatial data science</li><li>Machine learning for spatial analysis</li><li>Spatial statistics</li></ul>
+    <ul><li>Urban heat and climate resilience</li><li>Environmental monitoring and land use change</li><li>Carbon and ecosystems</li><li>Blue-green-grey infrastructure and spatial equity</li></ul>
   </div>
 </div></section>
 
+<section class="solid" id="skills">
+  <div class="wrap"><h2>Skills</h2></div>
+  <div id="peaks" data-land="assets/data/mountains.webp"><canvas aria-hidden="true"></canvas><ul><li class="l" data-at="0.19 0.11 0.57 0.185">Google Earth Engine</li><li class="l" data-at="0.50 0.12 0.62 0.065">ArcGIS Pro</li><li class="l" data-at="0.80 0.13 0.42 0.245">Remote sensing</li><li class="l" data-at="0.385 0.385 0.25 0.285">Python</li><li class="m" data-at="0.645 0.385 0.5 0.435">Drone image processing</li><li class="l" data-at="0.91 0.44 0.78 0.138">QGIS</li><li class="l" data-at="0.14 0.555 0.32 0.36">Atlas.ti</li><li class="l" data-at="0.48 0.6 0.74 0.285">SPSS</li><li class="m" data-at="0.735 0.605 0.29 0.508">JavaScript</li><li class="m" data-at="0.285 0.735 0.74 0.508">AutoCAD</li><li class="m" data-at="0.615 0.8 0.28 0.582">SketchUp</li><li class="m" data-at="0.855 0.775 0.36 0.656">Google Earth Pro</li><li class="s" data-at="0.075 0.375 0.74 0.582">GeoPandas</li><li class="s" data-at="0.565 0.262 0.78 0.36">Pandas</li><li class="s" data-at="0.955 0.625 0.8 0.656">NumPy</li><li class="s" data-at="0.315 0.545 0.27 0.728">Rasterio</li><li class="s" data-at="0.085 0.755 0.72 0.728">Geemap</li><li class="s" data-at="0.45 0.845 0.29 0.798">Scikit-learn</li><li class="s" data-at="0.175 0.885 0.74 0.798">Matplotlib</li><li class="s" data-at="0.61 0.515 0.26 0.868">Field surveys</li><li class="s" data-at="0.335 0.89 0.7 0.868">D5 Render</li><li class="s" data-at="0.765 0.895 0.5 0.936">Microsoft Office</li></ul></div>
+</section>
+
 
 <section class="intro" id="projects"><div class="wrap">
-  <div><h2>Featured projects</h2><p style="margin-top:20px">Five research projects, each shown on the ground it covers. Two are published. Three are under review, so only their design is described here until they are accepted.</p><p class="note">On the 3D map, the temperature layers for Dhaka and the five cities come from the published papers. For papers under review, only the study area boundary is shown. Terrain height is exaggerated.</p></div>
+  <div><h2>Featured projects</h2><p style="margin-top:20px">Five research projects, each shown on the ground it covers. Two are conference papers from 2026, one is accepted for January 2027 and two are under review. Only the design is described for papers that are not published yet.</p><p class="note">On the 3D map, the temperature layers for Dhaka and the five cities come from the 2026 conference papers. For the other papers, only the study area boundary is shown. Terrain height is exaggerated.</p></div>
   <ol class="index"><li><a href="#dhaka"><b>A spatio-temporal assessment of urban ecological quality influenced by land surface temperature dynamics and thermal field variance in Dhaka</b><span>Dhaka<i>ICSD 2026</i></span></a></li><li><a href="#cities"><b>Spatiotemporal assessment of urban thermal discomfort in major cities of Bangladesh using cloud-based geospatial indices</b><span>Five cities<i>ICSD 2026</i></span></a></li><li><a href="#flood"><b>Multidimensional Vulnerability Assessment for Flood-Prone Rural Communities in Rajshahi: An Index-Based Approach</b><span>Charghat and Bagha<i>ICWFM-2027</i></span></a></li><li><a href="#corridor"><b>Assessing the Spatiotemporal Impacts of Infrastructure-Driven Roadside Forest Degradation on Carbon Sequestration and Thermal Equity in Meherpur, Bangladesh</b><span>Meherpur<i>Remote Sensing and Environmental Justice</i></span></a></li><li><a href="#green"><b>A GIS-Based Multi-Criteria Decision Framework for Integrated Blue-Green-Grey Infrastructure to Enhance Stormwater Management in Rajshahi City</b><span>Rajshahi City<i>City and Environment Interactions</i></span></a></li></ol>
 </div></section>
 
 <section class="half study" id="dhaka" data-view="dhaka" data-side="left"><div class="wrap"><article class="panel">
-  <div class="meta"><span class="tag">Published 2026</span>Co-author<span class="plate sd">ICSD 2026</span></div>
+  <div class="meta"><span class="tag">Conference paper, 2026</span>Co-author<span class="plate sd">ICSD 2026</span></div>
   <h3><a href="https://www.researchgate.net/publication/403723956_A_spatio-temporal_assessment_of_urban_ecological_quality_influenced_by_land_surface_temperature_dynamics_and_thermal_field_variance_in_Dhaka" target="_blank" rel="noopener">A spatio-temporal assessment of urban ecological quality influenced by land surface temperature dynamics and thermal field variance in Dhaka</a></h3>
   <p class="authors">I. I. Mahfuj, N. F. Tamim, M. R. I. Rafi, <strong>S. Ahmed</strong></p>
   <p class="venue">Conference: <em>8th International Conference on Sustainable Development</em></p>
   <p>Thirty years of summer Landsat imagery, processed in Google Earth Engine, show scattered warm patches merging into one heat core across the city’s 306 km².</p>
+  <dl class="facts plan"><div><dt>Study area</dt><dd>Dhaka city, 306 km²</dd></div><div><dt>Data</dt><dd>Landsat 5, 7 and 8 summer imagery from 1995, 2010 and 2025</dd></div><div><dt>Method</dt><dd>Surface temperature, heat island intensity and thermal field variance, calculated in Google Earth Engine</dd></div></dl>
   <div class="seg" role="group" aria-label="Year shown on the map"><b>Temperature map</b><button type="button" data-year="1995">1995</button><button type="button" data-year="2010">2010</button><button type="button" data-year="2025" aria-pressed="true">2025</button></div>
   <div class="viz"><b>Share of the city by surface temperature</b><div class="yr"><span>1995</span><div class="strip"><i style="--w:25.43;--c:#2c5f8f;--t:#fff">25.43%</i><i style="--w:71.33;--c:#bcd9e4;--t:#2c1424">71.33%</i><i style="--w:2.99;--c:#e8834f;--t:#2c1424"></i><i style="--w:0.4;--c:#a3172b;--t:#fff"></i></div></div><div class="yr"><span>2010</span><div class="strip"><i style="--w:22.25;--c:#2c5f8f;--t:#fff">22.25%</i><i style="--w:71.61;--c:#bcd9e4;--t:#2c1424">71.61%</i><i style="--w:5.84;--c:#e8834f;--t:#2c1424"></i><i style="--w:0.4;--c:#a3172b;--t:#fff"></i></div></div><div class="yr"><span>2025</span><div class="strip"><i style="--w:0.4;--c:#2c5f8f;--t:#fff"></i><i style="--w:23.71;--c:#bcd9e4;--t:#2c1424">23.71%</i><i style="--w:70.77;--c:#e8834f;--t:#2c1424">70.77%</i><i style="--w:5.05;--c:#a3172b;--t:#fff"></i></div></div>
     <div class="key sm"><span style="--k:#2c5f8f">Below 25 °C</span><span style="--k:#bcd9e4">26–30 °C</span><span style="--k:#e8834f">31–35 °C</span><span style="--k:#a3172b">Above 35 °C</span></div></div>
@@ -311,11 +316,12 @@ if(!root.classList.contains('opening'))box.remove();else{
 </article></div></section>
 
 <section class="half right study" id="cities" data-view="cities" data-side="right"><div class="wrap"><article class="panel">
-  <div class="meta"><span class="tag">Published 2026</span>Co-author<span class="plate sd">ICSD 2026</span></div>
+  <div class="meta"><span class="tag">Conference paper, 2026</span>Co-author<span class="plate sd">ICSD 2026</span></div>
   <h3><a href="https://www.researchgate.net/publication/403721473_Spatiotemporal_assessment_of_urban_thermal_discomfort_in_major_cities_of_Bangladesh_using_cloud-based_geospatial_indices" target="_blank" rel="noopener">Spatiotemporal assessment of urban thermal discomfort in major cities of Bangladesh using cloud-based geospatial indices</a></h3>
   <p class="authors">N. F. Tamim, M. R. I. Rafi, <strong>S. Ahmed</strong>, I. I. Mahfuj</p>
   <p class="venue">Conference: <em>8th International Conference on Sustainable Development</em></p>
   <p>Landsat data from 2000 to 2025 compares Dhaka, Chattogram, Rajshahi, Sylhet and Mymensingh. Modest gains in vegetation did not offset the warming that came with denser building, most clearly in Dhaka.</p>
+  <dl class="facts plan"><div><dt>Study area</dt><dd>Dhaka, Chattogram, Rajshahi, Sylhet and Mymensingh</dd></div><div><dt>Data</dt><dd>Landsat 5, 7 and 8 summer imagery from 2000, 2011 and 2025</dd></div><div><dt>Method</dt><dd>Vegetation, surface temperature, heat island and thermal field variance, compared by class and city</dd></div></dl>
   <div class="seg" role="group" aria-label="City shown on the map"><b>Show on the map</b><button type="button" data-city="all" aria-pressed="true">All five</button><button type="button" data-city="dhaka">Dhaka</button><button type="button" data-city="chattogram">Chattogram</button><button type="button" data-city="rajshahi">Rajshahi</button><button type="button" data-city="sylhet">Sylhet</button><button type="button" data-city="mymensingh">Mymensingh</button></div>
   <div class="viz"><b>Land under the strongest thermal stress in 2025</b><div class="rows str"><div><span>Chattogram</span><i style="--w:92.9%"><u style="left:89.1%"></u></i><span>46.5%</span></div><div><span>Dhaka</span><i style="--w:79.8%"><u style="left:75.6%"></u></i><span>~40%</span></div><div><span>Sylhet</span><i style="--w:63.2%"><u style="left:68.2%"></u></i><span>31.6%</span></div><div><span>Rajshahi</span><i style="--w:62.8%"><u style="left:55.9%"></u></i><span>31.4%</span></div><div><span>Mymensingh</span><i style="--w:57.8%"><u style="left:64.0%"></u></i><span>~29%</span></div></div><p class="cap">The line marks the share in 2000. These shares are not directly comparable with the Dhaka study above.</p></div>
   <div class="viz"><b>What changed from 2000 to 2025</b><div class="two"><div><span class="big hot">48% → 0.5%</span>land below 30 °C in Mymensingh</div><div><span class="big">+10–20%</span>vegetation in Mymensingh and Sylhet, against 4–5% in Dhaka</div></div></div>
@@ -325,13 +331,13 @@ if(!root.classList.contains('opening'))box.remove();else{
 </article></div></section>
 
 <section class="half study" id="flood" data-view="flood" data-side="left"><div class="wrap"><article class="panel">
-  <div class="meta"><span class="tag rev"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Under review</span>First author<span class="sub-to">Submitted to <span class="plate wfm">ICWFM-2027</span></span></div>
+  <div class="meta"><span class="tag acc"><svg class="i" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"/></svg>Accepted</span><span class="sub-to">January 2027 <span class="plate wfm">ICWFM-2027</span></span></div>
   <h3>Multidimensional Vulnerability Assessment for Flood-Prone Rural Communities in Rajshahi: An Index-Based Approach</h3>
   <p class="authors"><strong>S. Ahmed</strong>, M. R. I. Rafi, S. Islam, H. Abdullah</p>
   <p class="venue">Conference: <em>11th International Conference on Water and Flood Management</em></p>
   <p>Which households along the Padma are most vulnerable to flooding, and what makes them so? The study builds an index from a household survey in flood-prone parts of Bagha and Charghat Upazilas, home to 420,733 people in the 2022 census.</p>
-  <dl class="facts" style="margin-top:20px"><div><dt>Method</dt><dd>Household survey, then a composite index built with principal component analysis (PCA)</dd></div><div><dt>Measures</dt><dd>Social, economic, physical and attitudinal vulnerability</dd></div><div><dt>Study area</dt><dd>Bagha and Charghat, Rajshahi District</dd></div></dl>
-  <p class="res">Results and analysis maps will be added here once the paper is accepted.</p>
+  <dl class="facts plan"><div><dt>Study area</dt><dd>Bagha and Charghat, Rajshahi District</dd></div><div><dt>Data</dt><dd>Household survey on social, economic, physical and attitudinal vulnerability</dd></div><div><dt>Method</dt><dd>Composite index built with principal component analysis (PCA)</dd></div></dl>
+  <p class="res">Results and analysis maps will be added here once the paper is published.</p>
   <div class="key"><b>On the map</b><span class="area">Study area boundary</span></div>
 </article></div></section>
 
@@ -341,8 +347,8 @@ if(!root.classList.contains('opening'))box.remove();else{
   <p class="authors">I. I. Mahfuj, N. F. Tamim, <strong>S. Ahmed</strong>, S. Nur, M. A. R. Mullah</p>
   <p class="venue">Book: <em>Remote Sensing and Environmental Justice: Technologies for Environmental Equity</em></p>
   <p>Mature roadside trees were felled to widen a regional highway. The chapter measures what changed in vegetation, biomass and surface temperature, and asks who lives with the added heat.</p>
-  <dl class="facts" style="margin-top:20px"><div><dt>Method</dt><dd>Satellite comparison before and after tree felling, by distance from the road, with a control zone</dd></div><div><dt>Measures</dt><dd>Vegetation, biomass, carbon and land surface temperature</dd></div><div><dt>Study area</dt><dd>Regional highway corridor, Meherpur District</dd></div></dl>
-  <p class="res">Results and analysis maps will be added here once the paper is accepted.</p>
+  <dl class="facts plan"><div><dt>Study area</dt><dd>Regional highway corridor, Meherpur District</dd></div><div><dt>Data</dt><dd>Satellite imagery on vegetation, biomass, carbon and surface temperature</dd></div><div><dt>Method</dt><dd>Comparison before and after tree felling, by distance from the road, with a control zone</dd></div></dl>
+  <p class="res">Results and analysis maps will be added here once the paper is published.</p>
   <div class="key"><b>On the map</b><span class="area">Study area boundary</span></div>
 </article></div></section>
 
@@ -352,8 +358,8 @@ if(!root.classList.contains('opening'))box.remove();else{
   <p class="authors">M. R. I. Rafi, <strong>S. Ahmed</strong>, H. Abdullah, S. Islam, M. Islam, M. A. Islam</p>
   <p class="venue">Journal: <em>City and Environment Interactions</em></p>
   <p>Where should a city put rain gardens, floodable parks and permeable streets? This framework weighs mapped criteria with the Analytic Network Process, which accounts for how they influence each other.</p>
-  <dl class="facts" style="margin-top:20px"><div><dt>Method</dt><dd>GIS layers combined through the Analytic Network Process (ANP)</dd></div><div><dt>Measures</dt><dd>Physical, environmental, socio-spatial and accessibility criteria</dd></div><div><dt>Study area</dt><dd>Rajshahi City</dd></div></dl>
-  <p class="res">Results and analysis maps will be added here once the paper is accepted.</p>
+  <dl class="facts plan"><div><dt>Study area</dt><dd>Rajshahi City</dd></div><div><dt>Data</dt><dd>GIS layers on physical, environmental, socio-spatial and accessibility criteria</dd></div><div><dt>Method</dt><dd>Layers combined through the Analytic Network Process (ANP)</dd></div></dl>
+  <p class="res">Results and analysis maps will be added here once the paper is published.</p>
   <div class="key"><b>On the map</b><span class="area">Study area boundary</span></div>
 </article></div></section>
 
@@ -370,9 +376,9 @@ if(!root.classList.contains('opening'))box.remove();else{
 </div></div></section>
 
 <section class="solid" id="publications"><div class="wrap">
-  <div class="head"><h2>Publications and manuscripts</h2><a class="btn" href="https://www.researchgate.net/profile/Sabbir-Ahmed-141" target="_blank" rel="noopener">ResearchGate profile<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a></div>
+  <div class="head"><h2>Publications and manuscripts</h2><div class="row"><a class="btn" href="https://scholar.google.com/citations?user=zI7CnHkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a><a class="btn" href="https://www.researchgate.net/profile/Sabbir-Ahmed-141" target="_blank" rel="noopener">ResearchGate<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a></div></div>
   <h4>Conference papers</h4>
-  <ol class="pubs"><li><div><h3><a href="https://www.researchgate.net/publication/403723956_A_spatio-temporal_assessment_of_urban_ecological_quality_influenced_by_land_surface_temperature_dynamics_and_thermal_field_variance_in_Dhaka" target="_blank" rel="noopener">A spatio-temporal assessment of urban ecological quality influenced by land surface temperature dynamics and thermal field variance in Dhaka</a></h3><p class="au">I. I. Mahfuj, N. F. Tamim, M. R. I. Rafi, <strong>S. Ahmed</strong></p><dl class="ve" data-cite="8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 30 to 31 March 2026"><div><dt>Conference</dt><dd>8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 30 to 31 March 2026</dd></div><div><dt>Organiser</dt><dd><span class="plate"><img src="assets/uiu.png" width="264" height="91" alt="United International University"></span></dd></div></dl></div><div class="act"><span class="tag">Published 2026</span><a class="btn" href="https://www.researchgate.net/publication/403723956_A_spatio-temporal_assessment_of_urban_ecological_quality_influenced_by_land_surface_temperature_dynamics_and_thermal_field_variance_in_Dhaka" target="_blank" rel="noopener">View source<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a><button type="button" class="cite">Copy citation</button></div></li><li><div><h3><a href="https://www.researchgate.net/publication/403721473_Spatiotemporal_assessment_of_urban_thermal_discomfort_in_major_cities_of_Bangladesh_using_cloud-based_geospatial_indices" target="_blank" rel="noopener">Spatiotemporal assessment of urban thermal discomfort in major cities of Bangladesh using cloud-based geospatial indices</a></h3><p class="au">N. F. Tamim, M. R. I. Rafi, <strong>S. Ahmed</strong>, I. I. Mahfuj</p><dl class="ve" data-cite="8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 30 to 31 March 2026"><div><dt>Conference</dt><dd>8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 30 to 31 March 2026</dd></div><div><dt>Organiser</dt><dd><span class="plate"><img src="assets/uiu.png" width="264" height="91" alt="United International University"></span></dd></div></dl></div><div class="act"><span class="tag">Published 2026</span><a class="btn" href="https://www.researchgate.net/publication/403721473_Spatiotemporal_assessment_of_urban_thermal_discomfort_in_major_cities_of_Bangladesh_using_cloud-based_geospatial_indices" target="_blank" rel="noopener">View source<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a><button type="button" class="cite">Copy citation</button></div></li><li><div><h3>Multidimensional Vulnerability Assessment for Flood-Prone Rural Communities in Rajshahi: An Index-Based Approach</h3><p class="au"><strong>S. Ahmed</strong>, M. R. I. Rafi, S. Islam, H. Abdullah</p><dl class="ve" data-cite="11th International Conference on Water and Flood Management (ICWFM-2027), Dhaka, 24 to 26 January 2027 (under review)"><div><dt>Conference</dt><dd>11th International Conference on Water and Flood Management (ICWFM-2027), Dhaka, 24 to 26 January 2027<span class="plate wfm">ICWFM-2027</span></dd></div><div><dt>Organiser</dt><dd><span>Institute of Water and Flood Management (IWFM), BUET</span></dd></div></dl></div><div class="act"><span class="tag rev"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Under review</span><button type="button" class="cite">Copy citation</button></div></li></ol>
+  <ol class="pubs"><li><div><h3><a href="https://www.researchgate.net/publication/403723956_A_spatio-temporal_assessment_of_urban_ecological_quality_influenced_by_land_surface_temperature_dynamics_and_thermal_field_variance_in_Dhaka" target="_blank" rel="noopener">A spatio-temporal assessment of urban ecological quality influenced by land surface temperature dynamics and thermal field variance in Dhaka</a></h3><p class="au">I. I. Mahfuj, N. F. Tamim, M. R. I. Rafi, <strong>S. Ahmed</strong></p><dl class="ve" data-cite="8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 11 to 12 April 2026"><div><dt>Conference</dt><dd>8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 11 to 12 April 2026</dd></div><div><dt>Organiser</dt><dd><span class="plate"><img src="assets/uiu.png" width="264" height="91" alt="United International University"></span></dd></div></dl></div><div class="act"><span class="tag">Conference paper, 2026</span><a class="btn" href="https://www.researchgate.net/publication/403723956_A_spatio-temporal_assessment_of_urban_ecological_quality_influenced_by_land_surface_temperature_dynamics_and_thermal_field_variance_in_Dhaka" target="_blank" rel="noopener">View source<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a><button type="button" class="cite">Copy citation</button></div></li><li><div><h3><a href="https://www.researchgate.net/publication/403721473_Spatiotemporal_assessment_of_urban_thermal_discomfort_in_major_cities_of_Bangladesh_using_cloud-based_geospatial_indices" target="_blank" rel="noopener">Spatiotemporal assessment of urban thermal discomfort in major cities of Bangladesh using cloud-based geospatial indices</a></h3><p class="au">N. F. Tamim, M. R. I. Rafi, <strong>S. Ahmed</strong>, I. I. Mahfuj</p><dl class="ve" data-cite="8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 11 to 12 April 2026"><div><dt>Conference</dt><dd>8th International Conference on Sustainable Development (ICSD 2026), Dhaka, 11 to 12 April 2026</dd></div><div><dt>Organiser</dt><dd><span class="plate"><img src="assets/uiu.png" width="264" height="91" alt="United International University"></span></dd></div></dl></div><div class="act"><span class="tag">Conference paper, 2026</span><a class="btn" href="https://www.researchgate.net/publication/403721473_Spatiotemporal_assessment_of_urban_thermal_discomfort_in_major_cities_of_Bangladesh_using_cloud-based_geospatial_indices" target="_blank" rel="noopener">View source<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a><button type="button" class="cite">Copy citation</button></div></li><li><div><h3>Multidimensional Vulnerability Assessment for Flood-Prone Rural Communities in Rajshahi: An Index-Based Approach</h3><p class="au"><strong>S. Ahmed</strong>, M. R. I. Rafi, S. Islam, H. Abdullah</p><dl class="ve" data-cite="11th International Conference on Water and Flood Management (ICWFM-2027), Dhaka, 24 to 26 January 2027 (accepted)"><div><dt>Conference</dt><dd>11th International Conference on Water and Flood Management (ICWFM-2027), Dhaka, 24 to 26 January 2027<span class="plate wfm">ICWFM-2027</span></dd></div><div><dt>Organiser</dt><dd><span>Institute of Water and Flood Management (IWFM), BUET</span></dd></div></dl></div><div class="act"><span class="tag acc"><svg class="i" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5 10-11"/></svg>Accepted</span><button type="button" class="cite">Copy citation</button></div></li></ol>
   <h4>Book chapter</h4>
   <ol class="pubs"><li><div><h3>Assessing the Spatiotemporal Impacts of Infrastructure-Driven Roadside Forest Degradation on Carbon Sequestration and Thermal Equity in Meherpur, Bangladesh</h3><p class="au">I. I. Mahfuj, N. F. Tamim, <strong>S. Ahmed</strong>, S. Nur, M. A. R. Mullah</p><dl class="ve" data-cite="In Remote Sensing and Environmental Justice: Technologies for Environmental Equity, Elsevier (under review)"><div><dt>Book</dt><dd><em>Remote Sensing and Environmental Justice: Technologies for Environmental Equity</em></dd></div><div><dt>Submitted to</dt><dd><span class="plate els">ELSEVIER</span></dd></div></dl></div><div class="act"><span class="tag rev"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Under review</span><button type="button" class="cite">Copy citation</button></div></li></ol>
   <h4>Journal article</h4>
@@ -392,7 +398,7 @@ if(!root.classList.contains('opening'))box.remove();else{
   <h2>Get in touch</h2>
   <p style="margin-top:16px">For research collaboration, GIS work or a question about one of the papers, write to me.</p>
   <a class="mail" href="mailto:sabbir050ahmed09@gmail.com">sabbir050ahmed09@gmail.com</a>
-  <div class="row"><a class="btn main" id="cv" download="Sabbir_Ahmed_CV_2026.pdf" href="assets/Sabbir_Ahmed_CV_2026.pdf"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download CV (PDF)</a><a class="btn" href="https://www.researchgate.net/profile/Sabbir-Ahmed-141" target="_blank" rel="noopener">ResearchGate<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a><a class="btn" href="https://github.com/sabbir-ahmed-ruet" target="_blank" rel="noopener">GitHub<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a></div>
+  <div class="row"><a class="btn main" id="cv" download="Sabbir_Ahmed_CV_2026.pdf" href="assets/Sabbir_Ahmed_CV_2026.pdf"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Download CV (PDF)</a><a class="btn" href="https://scholar.google.com/citations?user=zI7CnHkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a><a class="btn" href="https://www.researchgate.net/profile/Sabbir-Ahmed-141" target="_blank" rel="noopener">ResearchGate<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a><a class="btn" href="https://github.com/sabbir-ahmed-ruet" target="_blank" rel="noopener">GitHub<svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/></svg></a></div>
 </div></div></section>
 </main>
 
@@ -400,7 +406,7 @@ if(!root.classList.contains('opening'))box.remove();else{
 <footer><div class="wrap">
   <div><a class="fname" href="#top">Sabbir Ahmed</a><p>Rajshahi, Bangladesh</p></div>
   <nav aria-label="Footer"><a href="#about">About</a><a href="#projects">Projects</a><a href="#work">Experience</a><a href="#publications">Publications</a><a href="#activities">Activities</a></nav>
-  <nav aria-label="Connect"><a href="mailto:sabbir050ahmed09@gmail.com">Email</a><a href="https://www.researchgate.net/profile/Sabbir-Ahmed-141" target="_blank" rel="noopener">ResearchGate</a><a href="https://github.com/sabbir-ahmed-ruet" target="_blank" rel="noopener">GitHub</a><a class="cv" href="#contact">Download CV</a></nav>
+  <nav aria-label="Connect"><a href="mailto:sabbir050ahmed09@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=zI7CnHkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a><a href="https://www.researchgate.net/profile/Sabbir-Ahmed-141" target="_blank" rel="noopener">ResearchGate</a><a href="https://github.com/sabbir-ahmed-ruet" target="_blank" rel="noopener">GitHub</a><a class="cv" href="#contact">Download CV</a></nav>
   <p class="src">Elevation: Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under Copernicus by the European Union and ESA) via Mapterhorn. Seabed: ETOPO1. Water: JRC Global Surface Water, European Commission (Pekel et al., 2016). Rivers and border: Natural Earth.</p>
 </div></footer>
 
@@ -437,6 +443,89 @@ for(const b of document.querySelectorAll('.seg button'))b.onclick=()=>{for(const
  if(innerWidth<860)b.closest('section').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 const p=$('#portrait');if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){p.onpointermove=e=>{const r=p.getBoundingClientRect();p.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*12+'deg');p.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*10+'deg')};p.onpointerleave=()=>{p.style.setProperty('--rx','0deg');p.style.setProperty('--ry','0deg')}}
 }
+</script>
+<script>/* skills: names float over the Meghalaya hills, real elevation seen from above, and bounce off the real summits */
+(()=>{
+const F=document.getElementById('peaks');if(!F)return;
+const ul=F.querySelector('ul'),cv=F.querySelector('canvas'),root=document.documentElement,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const gl=cv.getContext('webgl',{alpha:true,antialias:false,premultipliedAlpha:true});if(!gl)return;
+const MP=9,RIP=12;
+const VS='attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+const F2=`precision highp float;uniform vec2 R;uniform float K,T,sun,dk,ready;uniform sampler2D H;uniform vec4 V;uniform vec3 C[${MP}];uniform vec4 P[${RIP}];uniform vec3 lo,hi,sd,lt,ln,ac;
+float h1(vec2 p){p=fract(p*vec2(123.34,456.21));p+=dot(p,p+45.32);return fract(p.x*p.y);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*f*(f*(f*6.-15.)+10.);return mix(mix(h1(i),h1(i+vec2(1,0)),f.x),mix(h1(i+vec2(0,1)),h1(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){return n(p)*.5+n(p*2.03+7.1)*.27+n(p*4.1+3.3)*.15+n(p*8.3+1.7)*.08;}
+/* the picture holds four panels: slope east, slope south, height, contour lines every 150 m */
+float pn(vec2 u,float k){return texture2D(H,vec2(u.x,(k+clamp(u.y,.003,.997))/4.)).r;}
+float ht(vec2 u){float v=pn(u,2.);return v*v*20.;}
+void main(){vec2 p=vec2(gl_FragCoord.x,R.y*K-gl_FragCoord.y)/K,u=V.xy+p*V.zw;
+ vec2 g=(vec2(pn(u,0.),pn(u,1.))-.5)*2.;vec3 N=vec3(-g,sqrt(max(0.,1.-dot(g,g)))),L=normalize(vec3(cos(sun),sin(sun),.95));
+ float h=ht(u),f0=.689,sh=dot(N,L)-f0;vec3 c=mix(lo,hi,smoothstep(.4,9.,h));
+ c=sh>0.?mix(c,lt,min(1.,sh*mix(2.3,1.35,dk))*mix(.9,.72,dk)):mix(c,sd,min(1.,-sh*mix(1.75,1.25,dk))*.86);
+ float li=pn(u,3.);c=mix(c,ln,smoothstep(.05,.62,li)*mix(.8,.72,dk));
+ float cl=smoothstep(.50,.74,fb(p*.0036+vec2(-T*.028,T*.010)));c=mix(c,sd,cl*mix(.06,.28,dk));
+ for(int i=0;i<${RIP};i++){vec4 o=P[i];if(o.w<.01)continue;float l=length(p-o.xy),a=o.z,fd=o.w*exp(-a*1.8),r=a*155.,b=exp(-pow((l-r)/(11.+a*17.),2.))*fd;c=mix(c,ac,clamp(b*(.2+li*1.2+max(0.,sh)*.5),0.,.95));c=mix(c,ac,exp(-l*l/620.)*exp(-a*3.2)*o.w*.8);}
+ for(int i=0;i<${MP};i++){if(C[i].z<.5)continue;vec2 q2=p-C[i].xy;q2.y=-q2.y;float d=max(abs(q2.x)*.866+q2.y*.5,-q2.y)-3.6;c=mix(c,mix(lt,sd,dk),1.-smoothstep(1.2,2.2,d));c=mix(c,ln,1.-smoothstep(-.4,.5,d));}
+ float ed=min(p.y,R.y-p.y)+(fb(p*.011+2.)-.5)*64.,al=smoothstep(4.,62.,ed)*ready;gl_FragColor=vec4(c*al,al);}`;
+const sh=(t,s)=>{const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o));return o};
+const prog=f=>{const p=gl.createProgram();gl.attachShader(p,sh(gl.VERTEX_SHADER,VS));gl.attachShader(p,sh(gl.FRAGMENT_SHADER,f));gl.bindAttribLocation(p,0,'p');gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error('link');const u={};return{p,u:n=>u[n]??=gl.getUniformLocation(p,n)}};
+let B;try{B=prog(F2)}catch(e){console.warn('skills',e);return}
+gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
+const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4));for(const[a,b]of[[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);let ready=0,lit=0;
+const hex=s=>[1,3,5].map(i=>parseInt(s.substr(i,2),16)/255),PAL={light:{lo:'#e0cfd8',hi:'#d2c7ce',sd:'#4a3641',lt:'#ffffff',ln:'#6f1a40',ac:'#e0432a'},dark:{lo:'#35182c',hi:'#5a2c48',sd:'#14060f',lt:'#f0a68c',ln:'#ffc9a6',ac:'#fff0b8'}};for(const t in PAL)for(const k in PAL[t])PAL[t][k]=hex(PAL[t][k]);
+F.classList.add('on');
+/* real summits: east and south position in the picture, metres. Most prominent first */
+const AR=1920/970,TOPS=[[0.8297,0.7701,1695],[0.9245,0.8082,1666],[0.1755,0.5773,1373],[0.976,0.7608,1798],[0.5958,0.5495,1935],[0.5458,0.5629,1864],[0.4828,0.532,1895],[0.3115,0.6928,822],[0.8646,0.1464,803],[0.713,0.5825,1376],[0.5193,0.2948,680],[0.6599,0.3969,1194],[0.2776,0.3804,495],[0.6109,0.1423,539],[0.2432,0.4907,629],[0.2276,0.733,307],[0.2214,0.2454,515],[0.1698,0.0505,389],[0.5589,0.0897,298],[0.7031,0.1268,238]];
+const shade=document.createElement('div');shade.className='shade';shade.setAttribute('aria-hidden','true');cv.after(shade);
+const N=[...ul.children].map((e,i)=>{const[x,y,px,py]=e.dataset.at.split(' ').map(Number),g=document.createElement('span');g.textContent=e.textContent;g.className=e.className;shade.append(g);const a=i*2.4;return{e,g,i,fx:x,fy:y,px,py,x:0,y:0,vx:Math.cos(a)*18,vy:Math.sin(a)*18,c:20+i*5%11,z:still?0:170,vz:0,sq:0,in:still,hit:0,at:null,cnt:0,over:0,base:0,ov:0}});
+
+let W=0,H=0,K=1,ph=false,S=[],drag=null,seen=0,on=false,raf=0,T=30,last=0,slow=.016,rn=0,cap=1.5;const m={x:0,y:0,vx:0,vy:0,t:0};
+const rip=Array.from({length:RIP},()=>({x:0,y:0,t:99,s:0})),Pu=new Float32Array(RIP*4),ping=(x,y,s)=>{const r=rip[rn++%RIP];r.x=x;r.y=y;r.t=0;r.s=s};
+const C=new Float32Array(MP*3);let V=[0,0,1,1];
+function size(){const oW=W,oH=H;W=F.clientWidth;ph=W<900;H=ph?1010:Math.max(600,Math.min(720,innerHeight*.8));F.style.height=H+'px';K=Math.min(cap,devicePixelRatio||1);cv.width=Math.round(W*K);cv.height=Math.round(H*K);H=cv.height/K;gl.viewport(0,0,cv.width,cv.height);
+ const s=Math.max(W/AR,H)*(ph?1.2:1.03),iw=s*AR,ih=s,u0=Math.max(0,Math.min(1-W/iw,(ph?.272:.5)-W/iw/2)),v0=(1-H/ih)*(ph?.25:.4);V=[u0,v0,1/iw,1/ih];S=[];const gap=ph?150:Math.max(190,W*.15);
+ for(const[a,b]of TOPS){const x=(a-u0)*iw,y=(b-v0)*ih;if(S.length<(ph?6:8)&&x>(ph?26:46)&&x<W-(ph?26:46)&&y>74&&y<H-74&&S.every(o=>Math.hypot(o.x-x,(o.y-y)*1.25)>gap))S.push({x,y,q:ph?10:13})}C.fill(0);S.forEach((o,i)=>C.set([o.x,o.y,1],i*3));
+ for(const n of N){n.w=n.e.offsetWidth;n.h=n.e.offsetHeight;n.hw=n.w/2+(ph?5:9);n.hh=n.h/2+(ph?4:6);if(oW){n.x*=W/oW;n.y*=H/oH}else{n.x=(ph?n.px:n.fx)*W;n.y=(ph?n.py:n.fy)*H}}
+ for(let k=0;k<260;k++)solve(0);
+ if(!on)draw(0)}
+/* keep names off the summits, off each other and inside the land. dt 0 only settles the layout */
+function solve(dt){const live=dt>0;
+ for(const n of N){if(drag===n)continue;
+  for(const s of S){const ox=s.x-n.x,oy=s.y-n.y,cx=Math.max(-n.hw,Math.min(n.hw,ox)),cy=Math.max(-n.hh,Math.min(n.hh,oy));let nx=cx-ox,ny=cy-oy,d=Math.hypot(nx,ny),pen;
+   if(Math.abs(ox)<n.hw&&Math.abs(oy)<n.hh){const ax=n.hw-Math.abs(ox),ay=n.hh-Math.abs(oy);if(ay<=ax){nx=0;ny=oy>0?-1:1;pen=ay+s.q}else{ny=0;nx=ox>0?-1:1;pen=ax+s.q}}else{if(d>=s.q)continue;pen=s.q-d;nx/=d||1;ny/=d||1}
+   const wx=n.hw*1.07+4;if(Math.abs(nx)>.5&&(nx<0?n.x-pen<wx:n.x+pen>W-wx)){nx=0;ny=oy>0?-1:1;if(ny<0?n.y-n.hh<70:n.y+n.hh>H-70)ny=-ny;pen=n.hh+s.q+6-Math.abs(oy)}
+   if(live&&T<n.over){if(n.over-T<.3)n.over=T+.3;continue}
+   const mv=live?Math.min(pen,260*dt):pen*.5;n.x+=nx*mv;n.y+=ny*mv;if(!live)continue;
+   const v=n.vx*nx+n.vy*ny;if(v<0){n.vx-=2*v*nx;n.vy-=2*v*ny}
+   if(T-n.hit>.45&&n.in){n.cnt=n.at===s&&T-n.hit<4.5?n.cnt+1:1;n.at=s;n.hit=T;if(n.cnt>2){n.cnt=0;n.over=T+2.6;const gx=W/2-n.x,gy=H/2-n.y,gl_=Math.hypot(gx,gy)||1;n.vx=gx/gl_*95;n.vy=gy/gl_*95;n.vz=Math.max(n.vz,150);ping(s.x,s.y,1);continue}const b=62+Math.min(60,-Math.min(0,v));n.vx=nx*b+n.vx*.5;n.vy=ny*b+n.vy*.5;n.vz=Math.max(n.vz,215);n.sq=1;ping(s.x,s.y,1)}}
+  const mx=n.hw*1.07+4,my=(ph?36:42)+n.hh*.6;if(n.x<mx){n.x=mx;n.vx=Math.abs(n.vx)}else if(n.x>W-mx){n.x=W-mx;n.vx=-Math.abs(n.vx)}if(n.y<my){n.y=my;n.vy=Math.abs(n.vy)}else if(n.y>H-my){n.y=H-my;n.vy=-Math.abs(n.vy)}}
+ for(let i=0;i<N.length;i++)for(let j=i+1;j<N.length;j++){const a=N[i],b=N[j],dx=b.x-a.x,dy=b.y-a.y,px=a.hw+b.hw-Math.abs(dx),py=a.hh+b.hh-Math.abs(dy);if(px<=0||py<=0)continue;if(live&&Math.min(px,py)>4){const l=a.w>b.w?a:b;l.ov+=dt;if(l.ov>.25){l.ov=0;l.over=Math.max(l.over,T+1.8)}}const ma=drag===a?1e6:a.w*a.h,mb=drag===b?1e6:b.w*b.h,ra=mb/(ma+mb),rb=1-ra;
+  const ax=px<py,sg=(ax?dx:dy)>=0?1:-1,p=live?Math.min(ax?px:py,150*dt):(ax?px:py)*.5;if(ax){a.x-=sg*p*ra;b.x+=sg*p*rb}else{a.y-=sg*p*ra;b.y+=sg*p*rb}
+  if(live){const k=ax?'vx':'vy',r=(b[k]-a[k])*sg;if(r<0){a[k]+=r*sg*1.7*ra;b[k]-=r*sg*1.7*rb}}}}
+function draw(dt){T+=dt;seen+=dt;
+ if(dt>0){const k=Math.exp(-dt*1.1);for(const n of N){if(!n.in&&seen>.15+n.i*.075){n.in=true;n.vz=-40}
+   if(drag===n){const tx=m.x-n.ox,ty=m.y-n.oy;n.vx=(tx-n.x)/Math.max(dt,.008)*.5;n.vy=(ty-n.y)/Math.max(dt,.008)*.5;n.x=tx;n.y=ty;n.z+=(26-n.z)*Math.min(1,dt*10);n.vz=0;continue}
+   const v=Math.hypot(n.vx,n.vy)||1,a=Math.sin(T*.23+n.i*2.7)*.22*dt,ca=Math.cos(a),sa=Math.sin(a),cr=n.c*Math.max(1,W/1250),f=(cr+(v-cr)*k)/v,q=Math.min(f*v,520)/v,x=n.vx*q,y=n.vy*q;n.vx=x*ca-y*sa;n.vy=x*sa+y*ca;n.x+=n.vx*dt;n.y+=n.vy*dt;
+   if(n.in){n.base+=((T<n.over?30:0)-n.base)*Math.min(1,dt*4);n.vz-=820*dt;n.z+=n.vz*dt;if(n.z<n.base){n.z=n.base;if(n.vz<-60){if(n.vz<-250)ping(n.x,n.y,.3);n.vz*=-.42}else n.vz=0}}n.ov=Math.max(0,n.ov-dt*.3);n.sq*=Math.exp(-dt*5)}
+  solve(dt);m.vx*=.8;m.vy*=.8}
+ for(const n of N){const z=n.z+(still?0:Math.sin(T*1.1+n.i*1.7)*1.6+1.6),s=1+z/300,w=Math.sin(T*26)*n.sq*.045,o=n.in?Math.max(0,Math.min(1,1.25-(n.z-40)/120)):0;n.e.style.opacity=o;n.e.style.transform=`translate(${(n.x-n.w/2).toFixed(2)}px,${(n.y-n.h/2-z*.35).toFixed(2)}px) rotate(${(n.vx*.012).toFixed(3)}deg) scale(${(s+w).toFixed(4)},${(s-w).toFixed(4)})`;
+  n.g.style.opacity=o*Math.max(.1,.42-z*.0045);n.g.style.transform=`translate(${(n.x-n.w/2+6+z*.5).toFixed(2)}px,${(n.y-n.h/2+9+z*.62).toFixed(2)}px)`}
+ lit+=(ready-lit)*(still?1:Math.min(1,dt*2.5));
+ for(let i=0;i<RIP;i++){const r=rip[i];r.t+=dt;Pu.set([r.x,r.y,r.t,r.t<3?r.s:0],i*4)}
+ const dk=root.dataset.theme==='dark',c=PAL[dk?'dark':'light'];gl.useProgram(B.p);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);gl.uniform2f(B.u('R'),W,H);gl.uniform1f(B.u('K'),K);gl.uniform1f(B.u('ready'),lit);gl.uniform4fv(B.u('V'),V);gl.uniform3fv(B.u('C'),C);gl.uniform1f(B.u('T'),T);gl.uniform1f(B.u('dk'),dk?1:0);gl.uniform1f(B.u('sun'),-2.36+Math.sin(T*.16)*.6);gl.uniform4fv(B.u('P'),Pu);for(const k in c)gl.uniform3fv(B.u(k),c[k]);gl.drawArrays(gl.TRIANGLES,0,3)}
+function loop(now){if(!on)return;const g=(now-last)/1000;last=now;if(g<.2){slow=slow*.95+g*.05;if(slow>.03&&cap>.8){cap=cap>1?1:.75;slow=.016;size()}}draw(Math.min(.033,g||.016));raf=requestAnimationFrame(loop)}
+const at=e=>{const r=F.getBoundingClientRect();m.x=e.clientX-r.left;m.y=e.clientY-r.top};
+F.addEventListener('pointermove',e=>{if(still||e.pointerType!=='mouse')return;const x=m.x,y=m.y,t=e.timeStamp;at(e);const d=Math.max(8,t-m.t)/1000;m.t=t;if(drag||d>.2)return;const vx=(m.x-x)/d,vy=(m.y-y)/d;for(const n of N){const r=Math.hypot((n.x-m.x)/(n.hw+30),(n.y-m.y)/(n.hh+30));if(r<1){n.vx+=Math.max(-900,Math.min(900,vx))*.03*(1-r);n.vy+=Math.max(-900,Math.min(900,vy))*.03*(1-r)}}});
+F.addEventListener('pointerdown',e=>{if(still)return;at(e);const n=e.pointerType==='mouse'&&N.find(n=>n.e===e.target);if(n){drag=n;n.ox=m.x-n.x;n.oy=m.y-n.y;F.setPointerCapture(e.pointerId);e.preventDefault();return}
+ ping(m.x,m.y,1);for(const n of N){const dx=n.x-m.x,dy=n.y-m.y,l=Math.hypot(dx,dy)||1;if(l<230){const q=(1-l/230);n.vx+=dx/l*150*q;n.vy+=dy/l*150*q;n.vz=Math.max(n.vz,230*q)}}});
+for(const t of['pointerup','pointercancel'])addEventListener(t,()=>{if(drag){const v=Math.hypot(drag.vx,drag.vy);if(v>420){drag.vx*=420/v;drag.vy*=420/v}}drag=null});
+/* the terrain picture loads when the section comes near */
+const load=()=>{const g=new Image();g.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,tex);gl.pixelStorei(gl.UNPACK_ALIGNMENT,1);gl.texImage2D(gl.TEXTURE_2D,0,gl.LUMINANCE,gl.LUMINANCE,gl.UNSIGNED_BYTE,g);ready=1;if(still||!on){lit=still?1:lit;draw(0)}};g.src=F.dataset.land};
+new IntersectionObserver((x,o)=>{if(x[0].isIntersecting){o.disconnect();load()}},{rootMargin:'1400px 0px'}).observe(F);
+document.fonts.ready.then(()=>{size();let w=innerWidth;addEventListener('resize',()=>{if(innerWidth!==w){w=innerWidth;size()}});
+ if(still){draw(0);new MutationObserver(()=>draw(0)).observe(root,{attributeFilter:['data-theme']});return}
+ new IntersectionObserver(([x])=>{if(x.isIntersecting&&!on){on=true;last=performance.now();slow=.016;raf=requestAnimationFrame(loop)}else if(!x.isIntersecting){on=false;cancelAnimationFrame(raf)}},{rootMargin:'0px 0px -12% 0px'}).observe(F)});
+})();
 </script>
 <script src="assets/scene.js" defer></script>
 </body>

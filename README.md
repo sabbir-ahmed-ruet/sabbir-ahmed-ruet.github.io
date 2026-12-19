@@ -2,7 +2,7 @@
 
 The source of [sabbir-ahmed-ruet.github.io](https://sabbir-ahmed-ruet.github.io), an interactive 3D map portfolio.
 
-The map uses real elevation and water data. Temperature layers for Dhaka and five other cities come from published conference papers. Contour lines in the opening animation are drawn from the same elevation data.
+The map uses real elevation and water data. Temperature layers for Dhaka and five other cities come from the 2026 conference papers. Contour lines in the opening animation are drawn from the same elevation data.
 
 ## Structure
 
@@ -11,7 +11,7 @@ The map uses real elevation and water data. Temperature layers for Dhaka and fiv
 - `assets/scene.js`: the built file the page loads
 - `assets/data`: terrain and water data
 - `assets/layers`: temperature layers and study area boundaries
-- `assets/figures`: figures from the published papers
+- `assets/figures`: figures from the 2026 conference papers
 
 ## Credits
 
