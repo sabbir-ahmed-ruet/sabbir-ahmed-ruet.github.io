@@ -8,8 +8,9 @@ The map uses real elevation and water data. Temperature layers for Dhaka and fiv
 
 - `index.html`: page content and styles
 - `src/scene.js`: readable source of the 3D map
+- `src/skills.js`: readable source of the floating skills
 - `assets/scene.js`: the built file the page loads
-- `assets/data`: terrain and water data
+- `assets/data`: terrain and water data, and the mountain relief behind the skills
 - `assets/layers`: temperature layers and study area boundaries
 - `assets/figures`: figures from the 2026 conference papers
 
